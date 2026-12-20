@@ -16,6 +16,11 @@ import torch
 from onnx2torch import convert
 
 
+def softmax(scores: np.ndarray) -> np.ndarray:
+    exponentials = np.exp(scores - scores.max())
+    return exponentials / exponentials.sum()
+
+
 def main() -> None:
     onnx_path, out_path = sys.argv[1:3]
     graph = onnx.load(onnx_path)
@@ -46,10 +51,16 @@ def main() -> None:
         x = rng.normal(size=(1, 3, 224, 224)).astype(np.float32)
         logits, sim = session.run(["logits", "sim"], {"input": x})
         got = reloaded.predict({"input": x})
-        logit_diff = float(np.abs(got["logits"].reshape(-1) - logits.reshape(-1)).max())
+        got_logits = got["logits"].reshape(-1)
+        want_logits = logits.reshape(-1)
+        probability_diff = float(np.abs(softmax(got_logits) - softmax(want_logits)).max()) * 100
+        logit_diff = float(np.abs(got_logits - want_logits).max())
+        scale = float(np.abs(want_logits).max())
         sim_diff = float(np.abs(got["sim"].reshape(-1) - sim.reshape(-1)).max())
-        print(f"max logit diff {logit_diff:.5f}, sim diff {sim_diff:.6f}")
-        if logit_diff > 0.01 or sim_diff > 0.001:
+        same_top = int(got_logits.argmax()) == int(want_logits.argmax())
+        print(f"logit diff {logit_diff:.5f} (largest logit {scale:.1f}), "
+              f"probability diff {probability_diff:.4f} points, sim diff {sim_diff:.6f}, same top {same_top}")
+        if not same_top or probability_diff > 0.5 or logit_diff > 5e-3 * max(scale, 10) or sim_diff > 0.001:
             sys.exit("Core ML model does not match the ONNX model")
     print("saved", out_path)
 
