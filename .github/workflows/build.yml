@@ -6,11 +6,18 @@ on:
     tags: ["v*"]
   pull_request:
   workflow_dispatch:
+    inputs:
+      steps:
+        description: "Simulator self-test steps (see App/TV/Autopilot.swift)"
+        required: false
 
 env:
-  # Pyinsect 2.8 Oregon "damagefix2" (281 classes), from the public repo edafawd/pyinsect at this commit.
-  MODEL_COMMIT: 485fd04b58ae164907baf533670ae7d8340baf00
-  MODEL_NAME: insect_model_2.8_oregon_damagefix2
+  # The live Pyinsect site's models (wizkidzai/pyinsect at this commit). The app runs these natively;
+  # if the site switches to other model files, they run in the site's own onnxruntime-web instead.
+  MODEL_REPO: wizkidzai/pyinsect
+  MODEL_COMMIT: 80fb8e0be1d36499e83ab46cab6fb35e1a37023b
+  CLASSIFIER: insect_model_2.8_oregon_damagefix2
+  DEFAULT_STEPS: "until,wait:8,shot,select,wait:3,shot,down,shot,down,shot,right,shot,select,wait:4,shot,menu,wait:2,shot,pointer,move:200 150,shot,pointer,shot"
 
 jobs:
   build:
@@ -19,6 +26,9 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+
+      - name: Check the TV script's syntax
+        run: node --check App/Web/tv-shim.js
 
       - uses: actions/setup-python@v5
         with:
@@ -29,40 +39,49 @@ jobs:
           pip install "torch==2.7.0" "torchvision==0.22.0" "coremltools==9.0" "onnx2torch==1.5.15" \
             "onnx==1.17.0" "onnxruntime==1.20.1" pillow
 
-      - name: Download ONNX models
+      - name: Download the site's ONNX models
         run: |
           mkdir -p build/onnx
-          for f in "$MODEL_NAME" "${MODEL_NAME}_lowres"; do
-            curl -fsSL -o "build/onnx/$f.onnx" \
-              "https://raw.githubusercontent.com/edafawd/pyinsect/$MODEL_COMMIT/model/$f.onnx"
+          base="https://raw.githubusercontent.com/$MODEL_REPO/$MODEL_COMMIT/model"
+          for f in "$CLASSIFIER.onnx" "${CLASSIFIER}_lowres.onnx" insect_finder_ssdlite_v2.onnx \
+                   ai_detector.onnx.part1 ai_detector.onnx.part2; do
+            curl -fsSL -o "build/onnx/$f" "$base/$f"
           done
+          cat build/onnx/ai_detector.onnx.part1 build/onnx/ai_detector.onnx.part2 > build/onnx/ai_detector.onnx
           ls -l build/onnx
 
-      - name: Convert to Core ML (and check against ONNX)
+      - name: Convert to Core ML (each one checked against ONNX)
         run: |
           mkdir -p build/coreml Resources
-          python tools/convert.py "build/onnx/$MODEL_NAME.onnx" build/coreml/PyinsectOregon.mlpackage
-          python tools/convert.py "build/onnx/${MODEL_NAME}_lowres.onnx" build/coreml/PyinsectOregonLowRes.mlpackage
-          for m in PyinsectOregon PyinsectOregonLowRes; do
+          python tools/convert.py "build/onnx/$CLASSIFIER.onnx" build/coreml/PyinsectOregon.mlpackage
+          python tools/convert.py "build/onnx/${CLASSIFIER}_lowres.onnx" build/coreml/PyinsectOregonLowRes.mlpackage
+          python tools/convert.py build/onnx/insect_finder_ssdlite_v2.onnx build/coreml/InsectFinder.mlpackage --inputs unit
+          python tools/convert.py build/onnx/ai_detector.onnx build/coreml/AIDetector.mlpackage --inputs signed --precision fp16
+          for m in PyinsectOregon PyinsectOregonLowRes InsectFinder AIDetector; do
             xcrun coremlcompiler compile "build/coreml/$m.mlpackage" Resources/
           done
           cp tools/classes.json Resources/classes.json
-          ls -l Resources
+          du -sh Resources/*
 
-      - name: Check the app's code gives the site's answers on test photos
+      - name: Check the offline identifier gives the site's answers on test photos
         run: |
           swiftc -O -o build/verify App/Shared/*.swift tools/verify/main.swift
-          python tools/reference.py "build/onnx/$MODEL_NAME.onnx" "build/onnx/${MODEL_NAME}_lowres.onnx" testphotos/* > build/reference.jsonl
+          python tools/reference.py "build/onnx/$CLASSIFIER.onnx" "build/onnx/${CLASSIFIER}_lowres.onnx" testphotos/* > build/reference.jsonl
           build/verify Resources testphotos/* > build/app.jsonl
           python tools/compare.py build/reference.jsonl build/app.jsonl tools/classes.json
 
-      - name: Build the tvOS app (unsigned)
+      - name: Generate the Xcode project
         run: |
           brew install xcodegen
           xcodegen generate
+
+      - name: Build the tvOS app (unsigned .ipa)
+        run: |
           xcodebuild -project PyinsectTV.xcodeproj -target PyinsectTV -configuration Release \
             -sdk appletvos SYMROOT="$PWD/build/sym" \
-            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build > build/xcodebuild.log 2>&1 \
+            || { grep -E "error:" build/xcodebuild.log | head -60; tail -20 build/xcodebuild.log; exit 1; }
+          grep -E "warning:" build/xcodebuild.log | grep -v "/Library/" | sort -u | head -40 || true
           mkdir -p build/ipa/Payload
           cp -R build/sym/Release-appletvos/PyinsectTV.app build/ipa/Payload/
           (cd build/ipa && zip -qry ../PyinsectTV.ipa Payload)
@@ -72,6 +91,45 @@ jobs:
         with:
           name: PyinsectTV-ipa
           path: build/PyinsectTV.ipa
+
+      - name: Self-test in the tvOS simulator
+        continue-on-error: true
+        env:
+          STEPS: ${{ github.event.inputs.steps }}
+        run: |
+          xcodebuild -project PyinsectTV.xcodeproj -target PyinsectTV -configuration Debug \
+            -sdk appletvsimulator SYMROOT="$PWD/build/simsym" ARCHS=arm64 ONLY_ACTIVE_ARCH=NO \
+            CODE_SIGNING_ALLOWED=YES CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=- build > build/xcodebuild-sim.log 2>&1 \
+            || { grep -E "error:" build/xcodebuild-sim.log | head -40; exit 1; }
+          runtime=$(xcrun simctl list runtimes tvOS -j | python3 -c "import json,sys; r=[x for x in json.load(sys.stdin)['runtimes'] if x['isAvailable']]; print(r[-1]['identifier'])")
+          echo "runtime $runtime"
+          udid=$(xcrun simctl create "Pyinsect TV" com.apple.CoreSimulator.SimDeviceType.Apple-TV-1080p "$runtime")
+          xcrun simctl boot "$udid"
+          xcrun simctl bootstatus "$udid" -b
+          xcrun simctl install "$udid" build/simsym/Debug-appletvsimulator/PyinsectTV.app
+          xcrun simctl privacy "$udid" grant photos org.pyinsect.tv || true
+          xcrun simctl privacy "$udid" grant location org.pyinsect.tv || true
+          xcrun simctl addmedia "$udid" testphotos/eab-on-leaf.jpg testphotos/ash-galleries-closeup.jpg || true
+          SIMCTL_CHILD_PT_STEPS="${STEPS:-$DEFAULT_STEPS}" xcrun simctl launch --console-pty "$udid" org.pyinsect.tv > build/sim-console.txt 2>&1 &
+          data=""
+          for i in $(seq 1 60); do
+            sleep 5
+            data=$(xcrun simctl get_app_container "$udid" org.pyinsect.tv data 2>/dev/null || true)
+            if [ -n "$data" ] && grep -q "^done" "$data/Documents/autopilot/log.txt" 2>/dev/null; then break; fi
+          done
+          mkdir -p build/selftest
+          xcrun simctl io "$udid" screenshot build/selftest/final.png || true
+          [ -n "$data" ] && cp -R "$data/Documents/autopilot/." build/selftest/ 2>/dev/null || true
+          cp build/sim-console.txt build/selftest/ 2>/dev/null || true
+          cat build/selftest/log.txt || true
+          grep -E "Pyinsect TV|AUTOPILOT|rror" build/sim-console.txt | head -60 || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: simulator-selftest
+          path: build/selftest
+          if-no-files-found: ignore
 
       - name: Attach the .ipa to a release (tags only)
         if: startsWith(github.ref, 'refs/tags/v')

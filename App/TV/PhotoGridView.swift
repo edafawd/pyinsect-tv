@@ -9,13 +9,22 @@ struct PhotoGridView: View {
     private let columns = [GridItem(.adaptive(minimum: 300, maximum: 360), spacing: 48)]
 
     var body: some View {
+        ZStack {
+            PyBackdrop()
+            grid
+        }
+        .preferredColorScheme(.dark)
+    }
+
+    private var grid: some View {
         VStack(alignment: .leading, spacing: 24) {
             VStack(alignment: .leading, spacing: 8) {
-                Text("Pyinsect")
-                    .font(.largeTitle.bold())
-                Text("Pick a photo of an insect to identify it.")
-                    .font(.headline)
-                    .foregroundColor(.secondary)
+                Text("Pyinsect without the site")
+                    .font(.system(size: 56, weight: .bold))
+                    .foregroundColor(.pyCream)
+                Text("Pick a photo of an insect to identify it. Menu goes back.")
+                    .font(.system(size: 28))
+                    .foregroundColor(.pyMuted)
             }
             .padding(.horizontal, 80)
 
@@ -62,6 +71,7 @@ struct PhotoGridView: View {
     private func message(_ text: String) -> some View {
         Text(text)
             .font(.title3)
+            .foregroundColor(.pyCream)
             .multilineTextAlignment(.center)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
     }

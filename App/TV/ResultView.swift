@@ -19,6 +19,14 @@ struct ResultView: View {
     @State private var preview: UIImage?
 
     var body: some View {
+        ZStack {
+            PyBackdrop()
+            content
+        }
+        .preferredColorScheme(.dark)
+    }
+
+    private var content: some View {
         HStack(alignment: .top, spacing: 80) {
             ZStack {
                 Color.black.opacity(0.3)
@@ -93,7 +101,7 @@ private func makePreview(_ data: Data) -> UIImage? {
     return UIImage(cgImage: image)
 }
 
-private let invasiveRed = Color(red: 0.86, green: 0.2, blue: 0.18)
+private let invasiveRed = Color.pyAlert
 
 /// The verdict, the best three guesses, and what to do next.
 private struct ResultDetails: View {
@@ -111,7 +119,7 @@ private struct ResultDetails: View {
                 }
                 Text(best.commonName)
                     .font(.largeTitle.bold())
-                    .foregroundColor(best.invasive ? invasiveRed : .primary)
+                    .foregroundColor(best.invasive ? invasiveRed : .pyCream)
                 Text(best.scientificName).font(.title3).italic()
                 Text("\(Int(best.confidence.rounded()))% sure").font(.title3)
                 if best.invasive {
@@ -158,7 +166,7 @@ private struct GuessRow: View {
                 ZStack(alignment: .leading) {
                     Capsule().fill(Color.gray.opacity(0.3))
                     Capsule()
-                        .fill(guess.invasive ? invasiveRed : Color.green)
+                        .fill(guess.invasive ? invasiveRed : Color.pyMint)
                         .frame(width: geometry.size.width * guess.confidence / 100)
                 }
             }

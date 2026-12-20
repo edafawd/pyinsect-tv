@@ -3,3 +3,4 @@ Resources/
 PyinsectTV.xcodeproj/
 App/Info.plist
 .DS_Store
+__pycache__/

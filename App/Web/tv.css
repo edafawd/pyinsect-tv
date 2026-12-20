@@ -1,0 +1,42 @@
+/* Pyinsect TV: added to the Pyinsect site inside the Apple TV app. */
+
+/* The button the remote is on: a thick mint ring, easy to see from the sofa. */
+.tv-focus {
+  outline: 5px solid #86d3a1 !important;
+  outline-offset: 4px !important;
+  box-shadow: 0 0 0 10px rgba(134, 211, 161, .28), 0 10px 30px rgba(0, 0, 0, .35) !important;
+  transition: outline-offset .12s ease, box-shadow .12s ease;
+}
+html.tv-pointer .tv-focus { outline: none !important; box-shadow: none !important; }
+
+/* Frosted glass is very slow on an Apple TV HD: use solid glass in the site's colors instead. */
+html.tv *, html.tv *::before, html.tv *::after {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+html.tv { --glass: rgba(255, 255, 255, .86); --glass-strong: rgba(255, 255, 255, .94); }
+@media (prefers-color-scheme: dark) {
+  html.tv { --glass: rgba(28, 40, 34, .92); --glass-strong: rgba(36, 50, 43, .96); }
+}
+html.tv body { background-attachment: scroll; }
+
+/* No cursor or hover effects to show on a TV, and no text selection. */
+html.tv, html.tv * { cursor: none !important; -webkit-user-select: none; user-select: none; }
+html.tv input, html.tv textarea { -webkit-user-select: text; user-select: text; }
+
+.tv-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  max-width: 80vw;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: rgba(21, 36, 27, .94);
+  color: #f3f5ef;
+  font: 600 16px/1.35 "IBM Plex Sans", system-ui, sans-serif;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .35);
+  z-index: 2147483647;
+  pointer-events: none;
+}
+.tv-toast[hidden] { display: none; }
