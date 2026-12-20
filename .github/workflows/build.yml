@@ -1,0 +1,80 @@
+name: Build Apple TV app
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+env:
+  # Pyinsect 2.8 Oregon "damagefix2" (281 classes), from the public repo edafawd/pyinsect at this commit.
+  MODEL_COMMIT: 485fd04b58ae164907baf533670ae7d8340baf00
+  MODEL_NAME: insect_model_2.8_oregon_damagefix2
+
+jobs:
+  build:
+    runs-on: macos-15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install converter
+        run: |
+          pip install "torch==2.7.0" "torchvision==0.22.0" "coremltools==9.0" "onnx2torch==1.5.15" \
+            "onnx==1.17.0" "onnxruntime==1.20.1" pillow
+
+      - name: Download ONNX models
+        run: |
+          mkdir -p build/onnx
+          for f in "$MODEL_NAME" "${MODEL_NAME}_lowres"; do
+            curl -fsSL -o "build/onnx/$f.onnx" \
+              "https://raw.githubusercontent.com/edafawd/pyinsect/$MODEL_COMMIT/model/$f.onnx"
+          done
+          ls -l build/onnx
+
+      - name: Convert to Core ML (and check against ONNX)
+        run: |
+          mkdir -p build/coreml Resources
+          python tools/convert.py "build/onnx/$MODEL_NAME.onnx" build/coreml/PyinsectOregon.mlpackage
+          python tools/convert.py "build/onnx/${MODEL_NAME}_lowres.onnx" build/coreml/PyinsectOregonLowRes.mlpackage
+          for m in PyinsectOregon PyinsectOregonLowRes; do
+            xcrun coremlcompiler compile "build/coreml/$m.mlpackage" Resources/
+          done
+          cp tools/classes.json Resources/classes.json
+          ls -l Resources
+
+      - name: Check the app's code gives the site's answers on test photos
+        run: |
+          swiftc -O -o build/verify App/Shared/*.swift tools/verify/main.swift
+          python tools/reference.py "build/onnx/$MODEL_NAME.onnx" "build/onnx/${MODEL_NAME}_lowres.onnx" testphotos/* > build/reference.jsonl
+          build/verify Resources testphotos/* > build/app.jsonl
+          python tools/compare.py build/reference.jsonl build/app.jsonl tools/classes.json
+
+      - name: Build the tvOS app (unsigned)
+        run: |
+          brew install xcodegen
+          xcodegen generate
+          xcodebuild -project PyinsectTV.xcodeproj -target PyinsectTV -configuration Release \
+            -sdk appletvos SYMROOT="$PWD/build/sym" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+          mkdir -p build/ipa/Payload
+          cp -R build/sym/Release-appletvos/PyinsectTV.app build/ipa/Payload/
+          (cd build/ipa && zip -qry ../PyinsectTV.ipa Payload)
+          ls -l build/PyinsectTV.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PyinsectTV-ipa
+          path: build/PyinsectTV.ipa
+
+      - name: Attach the .ipa to a release (tags only)
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" build/PyinsectTV.ipa --title "Pyinsect TV $GITHUB_REF_NAME" --notes "Unsigned tvOS build. Sign and install it with your sideloading tool."

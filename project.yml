@@ -1,0 +1,41 @@
+name: PyinsectTV
+options:
+  bundleIdPrefix: org.pyinsect
+  deploymentTarget:
+    tvOS: "15.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CODE_SIGNING_ALLOWED: "NO"
+    CODE_SIGNING_REQUIRED: "NO"
+    CODE_SIGN_IDENTITY: ""
+targets:
+  PyinsectTV:
+    type: application
+    platform: tvOS
+    sources:
+      - path: App
+      # Made by the build (tools/convert.py + coremlcompiler); copied into the app as they are.
+      - path: Resources/PyinsectOregon.mlmodelc
+        type: folder
+        buildPhase: resources
+      - path: Resources/PyinsectOregonLowRes.mlmodelc
+        type: folder
+        buildPhase: resources
+      - path: Resources/classes.json
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.pyinsect.tv
+        PRODUCT_NAME: PyinsectTV
+        TARGETED_DEVICE_FAMILY: "3"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Pyinsect
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSPhotoLibraryUsageDescription: Pyinsect looks at the photo you pick to identify the insect in it. Photos stay on your Apple TV.
+        UIRequiredDeviceCapabilities: [arm64]

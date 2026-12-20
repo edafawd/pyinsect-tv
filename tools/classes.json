@@ -1,0 +1,1428 @@
+[
+	{
+		"id": "achroia_grisella",
+		"commonName": "Lesser Wax Moth",
+		"scientificName": "Achroia grisella"
+	},
+	{
+		"id": "adalia_bipunctata",
+		"commonName": "Two-spotted Lady Beetle",
+		"scientificName": "Adalia bipunctata"
+	},
+	{
+		"id": "agapostemon_femoratus",
+		"commonName": "Green Sweat Bee",
+		"scientificName": "Agapostemon femoratus"
+	},
+	{
+		"id": "agapostemon_texanus",
+		"commonName": "Texas Striped Sweat Bee",
+		"scientificName": "Agapostemon texanus"
+	},
+	{
+		"id": "agapostemon_virescens",
+		"commonName": "Bicolored Striped Sweat Bee",
+		"scientificName": "Agapostemon virescens"
+	},
+	{
+		"id": "aglais_milberti",
+		"commonName": "Milbert's Tortoiseshell",
+		"scientificName": "Aglais milberti"
+	},
+	{
+		"id": "agonum_muelleri",
+		"commonName": "Ground Beetle",
+		"scientificName": "Agonum muelleri"
+	},
+	{
+		"id": "agrilus_anxius_politus",
+		"commonName": "Bronze Birch Borer / Willow Gall Limb Borer",
+		"scientificName": "Agrilus anxius politus"
+	},
+	{
+		"id": "agrilus_anxius_politus_damage",
+		"commonName": "Bronze Birch Borer damage",
+		"scientificName": "Agrilus anxius politus, damage"
+	},
+	{
+		"id": "agrilus_cuprescens",
+		"commonName": "Rose Stem Girdler",
+		"scientificName": "Agrilus cuprescens"
+	},
+	{
+		"id": "agrilus_cyanescens",
+		"commonName": "Honeysuckle Borer (a bluish jewel beetle)",
+		"scientificName": "Agrilus cyanescens"
+	},
+	{
+		"id": "agrilus_planipennis",
+		"commonName": "Emerald Ash Borer",
+		"scientificName": "Agrilus planipennis",
+		"invasive": true
+	},
+	{
+		"id": "agrilus_planipennis_damage",
+		"commonName": "Emerald Ash Borer damage",
+		"scientificName": "Agrilus planipennis, damage"
+	},
+	{
+		"id": "agrotis_ipsilon",
+		"commonName": "Black Cutworm Moth",
+		"scientificName": "Agrotis ipsilon"
+	},
+	{
+		"id": "aleyrodidae",
+		"commonName": "Whitefly",
+		"scientificName": "Family Aleyrodidae, like the greenhouse whitefly"
+	},
+	{
+		"id": "amara_apricaria",
+		"commonName": "Ground Beetle",
+		"scientificName": "Amara apricaria"
+	},
+	{
+		"id": "ammophila_procera",
+		"commonName": "Thread-waisted Wasp",
+		"scientificName": "Ammophila procera"
+	},
+	{
+		"id": "anisandrus_dispar",
+		"commonName": "European Shothole Borer",
+		"scientificName": "Anisandrus dispar",
+		"invasive": true
+	},
+	{
+		"id": "anopheles_freeborni",
+		"commonName": "Western Malaria Mosquito",
+		"scientificName": "Anopheles freeborni"
+	},
+	{
+		"id": "anoplophora_glabripennis",
+		"commonName": "Asian Longhorned Beetle",
+		"scientificName": "Anoplophora glabripennis",
+		"invasive": true
+	},
+	{
+		"id": "anthaxia_prasina",
+		"commonName": "Jewel Beetle",
+		"scientificName": "Anthaxia prasina"
+	},
+	{
+		"id": "antheraea_polyphemus",
+		"commonName": "Polyphemus Moth",
+		"scientificName": "Antheraea polyphemus"
+	},
+	{
+		"id": "anthocharis_sara",
+		"commonName": "Sara Orangetip",
+		"scientificName": "Anthocharis sara"
+	},
+	{
+		"id": "anthophora_urbana",
+		"commonName": "Urbane Digger Bee",
+		"scientificName": "Anthophora urbana"
+	},
+	{
+		"id": "anthrenus_scrophulariae",
+		"commonName": "Common Carpet Beetle",
+		"scientificName": "Anthrenus scrophulariae"
+	},
+	{
+		"id": "anthrenus_verbasci",
+		"commonName": "Varied Carpet Beetle",
+		"scientificName": "Anthrenus verbasci"
+	},
+	{
+		"id": "apantesis_ornata",
+		"commonName": "Ornate Tiger Moth",
+		"scientificName": "Apantesis ornata"
+	},
+	{
+		"id": "aphodius_fimetarius",
+		"commonName": "Dung Beetle",
+		"scientificName": "Aphodius fimetarius"
+	},
+	{
+		"id": "apis_mellifera",
+		"commonName": "Western Honey Bee",
+		"scientificName": "Apis mellifera"
+	},
+	{
+		"id": "argynnis_cybele",
+		"commonName": "Great Spangled Fritillary",
+		"scientificName": "Argynnis cybele"
+	},
+	{
+		"id": "argynnis_hydaspe_zerene",
+		"commonName": "Hydaspe Fritillary / Zerene Fritillary",
+		"scientificName": "Argynnis hydaspe zerene"
+	},
+	{
+		"id": "atlides_halesus",
+		"commonName": "Great Purple Hairstreak",
+		"scientificName": "Atlides halesus"
+	},
+	{
+		"id": "attagenus_unicolor",
+		"commonName": "Black Carpet Beetle",
+		"scientificName": "Attagenus unicolor"
+	},
+	{
+		"id": "autographa_californica",
+		"commonName": "Alfalfa Looper Moth",
+		"scientificName": "Autographa californica"
+	},
+	{
+		"id": "banasa_dimidiata",
+		"commonName": "Banasa Stink Bug",
+		"scientificName": "Banasa dimidiata"
+	},
+	{
+		"id": "bark_beetle_damage_other",
+		"commonName": "Bark / ambrosia beetle damage, other species",
+		"scientificName": "Trypodendron, Ips pini, Dendroctonus brevicomis, Orthotomicus, Anisandrus, Xyleborus, Sinodendron"
+	},
+	{
+		"id": "battus_philenor",
+		"commonName": "Pipevine Swallowtail",
+		"scientificName": "Battus philenor"
+	},
+	{
+		"id": "bembix_americana",
+		"commonName": "American Sand Wasp",
+		"scientificName": "Bembix americana"
+	},
+	{
+		"id": "biston_betularia",
+		"commonName": "Peppered Moth",
+		"scientificName": "Biston betularia"
+	},
+	{
+		"id": "blatta_orientalis",
+		"commonName": "Oriental Cockroach",
+		"scientificName": "Blatta orientalis"
+	},
+	{
+		"id": "blattella_germanica",
+		"commonName": "German Cockroach",
+		"scientificName": "Blattella germanica"
+	},
+	{
+		"id": "boloria_epithore",
+		"commonName": "Pacific Fritillary",
+		"scientificName": "Boloria epithore"
+	},
+	{
+		"id": "bombus",
+		"commonName": "Bumble bee",
+		"scientificName": "Bombus"
+	},
+	{
+		"id": "buprestis_adjecta_intricata",
+		"commonName": "Jewel Beetles",
+		"scientificName": "Buprestis adjecta intricata"
+	},
+	{
+		"id": "buprestis_aurulenta",
+		"commonName": "Golden Buprestid",
+		"scientificName": "Buprestis aurulenta"
+	},
+	{
+		"id": "buprestis_langii",
+		"commonName": "Metallic Wood-boring Beetle",
+		"scientificName": "Buprestis langii"
+	},
+	{
+		"id": "buprestis_subornata",
+		"commonName": "Metallic Wood-boring Beetle",
+		"scientificName": "Buprestis subornata"
+	},
+	{
+		"id": "buprestis_viridisuturalis",
+		"commonName": "Metallic wood-boring beetle (jewel beetle)",
+		"scientificName": "Buprestis viridisuturalis"
+	},
+	{
+		"id": "burnsius_communis",
+		"commonName": "Common Checkered-Skipper",
+		"scientificName": "Burnsius communis"
+	},
+	{
+		"id": "calliphora_vicina",
+		"commonName": "Bluebottle Blow Fly",
+		"scientificName": "Calliphora vicina"
+	},
+	{
+		"id": "callophrys_augustinus",
+		"commonName": "Brown Elfin",
+		"scientificName": "Callophrys augustinus"
+	},
+	{
+		"id": "callophrys_gryneus",
+		"commonName": "Juniper Hairstreak",
+		"scientificName": "Callophrys gryneus"
+	},
+	{
+		"id": "calosoma_cancellatum",
+		"commonName": "Caterpillar Hunter",
+		"scientificName": "Calosoma cancellatum"
+	},
+	{
+		"id": "carabus_granulatus",
+		"commonName": "Granulated Ground Beetle",
+		"scientificName": "Carabus granulatus"
+	},
+	{
+		"id": "carabus_nemoralis",
+		"commonName": "European Ground Beetle",
+		"scientificName": "Carabus nemoralis"
+	},
+	{
+		"id": "catocala_ilia",
+		"commonName": "Ilia Underwing",
+		"scientificName": "Catocala ilia"
+	},
+	{
+		"id": "catocala_relicta",
+		"commonName": "White Underwing",
+		"scientificName": "Catocala relicta"
+	},
+	{
+		"id": "catocala_unijuga",
+		"commonName": "Once-married Underwing",
+		"scientificName": "Catocala unijuga"
+	},
+	{
+		"id": "cecropterus_pylades",
+		"commonName": "Northern Cloudywing",
+		"scientificName": "Cecropterus pylades"
+	},
+	{
+		"id": "celastrina_echo",
+		"commonName": "Echo Azure",
+		"scientificName": "Celastrina echo"
+	},
+	{
+		"id": "ceratina_acantha",
+		"commonName": "Small Carpenter Bee",
+		"scientificName": "Ceratina acantha"
+	},
+	{
+		"id": "cercyonis_pegala",
+		"commonName": "Common Wood-Nymph",
+		"scientificName": "Cercyonis pegala"
+	},
+	{
+		"id": "cercyonis_sthenele",
+		"commonName": "Great Basin Wood-Nymph",
+		"scientificName": "Cercyonis sthenele"
+	},
+	{
+		"id": "chalybion_californicum",
+		"commonName": "Blue Mud Dauber",
+		"scientificName": "Chalybion californicum"
+	},
+	{
+		"id": "chilocorus_stigma",
+		"commonName": "Twice-stabbed Lady Beetle",
+		"scientificName": "Chilocorus stigma"
+	},
+	{
+		"id": "chinavia_hilaris",
+		"commonName": "Green Stink Bug",
+		"scientificName": "Chinavia hilaris"
+	},
+	{
+		"id": "chlaenius_sericeus",
+		"commonName": "Vivid Metallic Ground Beetle",
+		"scientificName": "Chlaenius sericeus"
+	},
+	{
+		"id": "chloridea_virescens",
+		"commonName": "Tobacco Budworm Moth",
+		"scientificName": "Chloridea virescens"
+	},
+	{
+		"id": "chrysis_fuscipennis",
+		"commonName": "Cuckoo Wasp",
+		"scientificName": "Chrysis fuscipennis"
+	},
+	{
+		"id": "chrysobothris_cyanella",
+		"commonName": "Metallic Wood-boring Beetle",
+		"scientificName": "Chrysobothris cyanella"
+	},
+	{
+		"id": "chrysobothris_viridicyanea",
+		"commonName": "Metallic Wood-boring Beetle",
+		"scientificName": "Chrysobothris viridicyanea"
+	},
+	{
+		"id": "chrysochus_cobaltinus",
+		"commonName": "Cobalt Milkweed Beetle",
+		"scientificName": "Chrysochus cobaltinus"
+	},
+	{
+		"id": "chrysodeixis_includens",
+		"commonName": "Soybean Looper Moth",
+		"scientificName": "Chrysodeixis includens"
+	},
+	{
+		"id": "cicadidae_other",
+		"commonName": "Cicada, other species",
+		"scientificName": "Okanagana and other cicadas, not Platypedia"
+	},
+	{
+		"id": "cicindela_oregona_repanda_tranquebarica",
+		"commonName": "Western Tiger Beetle / Bronzed Tiger Beetle / Oblique-lined Tiger Beetle",
+		"scientificName": "Cicindela oregona repanda tranquebarica"
+	},
+	{
+		"id": "cicindelidia_hemorrhagica",
+		"commonName": "Tiger Beetle",
+		"scientificName": "Cicindelidia hemorrhagica"
+	},
+	{
+		"id": "cimex_lectularius",
+		"commonName": "Common Bed Bug",
+		"scientificName": "Cimex lectularius"
+	},
+	{
+		"id": "coccinella_septempunctata",
+		"commonName": "Seven-spotted Lady Beetle",
+		"scientificName": "Coccinella septempunctata"
+	},
+	{
+		"id": "coccinella_trifasciata",
+		"commonName": "Three-banded Lady Beetle",
+		"scientificName": "Coccinella trifasciata"
+	},
+	{
+		"id": "colias_eurytheme_philodice",
+		"commonName": "Orange Sulphur / Clouded Sulphur",
+		"scientificName": "Colias eurytheme philodice"
+	},
+	{
+		"id": "coloradia_pandora",
+		"commonName": "Pandora Moth",
+		"scientificName": "Coloradia pandora"
+	},
+	{
+		"id": "coptotermes_formosanus",
+		"commonName": "Formosan Subterranean Termite",
+		"scientificName": "Coptotermes formosanus",
+		"invasive": true
+	},
+	{
+		"id": "cotinis_mutabilis",
+		"commonName": "Figeater Beetle",
+		"scientificName": "Cotinis mutabilis"
+	},
+	{
+		"id": "crambus_praefectellus",
+		"commonName": "Common Grass-veneer Moth",
+		"scientificName": "Crambus praefectellus"
+	},
+	{
+		"id": "culex_pipiens_tarsalis",
+		"commonName": "Northern House Mosquito / Western Encephalitis Mosquito",
+		"scientificName": "Culex pipiens tarsalis"
+	},
+	{
+		"id": "cycloneda_polita",
+		"commonName": "Western Blood-red Lady Beetle",
+		"scientificName": "Cycloneda polita"
+	},
+	{
+		"id": "cydalima_perspectalis",
+		"commonName": "Box Tree Moth",
+		"scientificName": "Cydalima perspectalis",
+		"invasive": true
+	},
+	{
+		"id": "cydia_pomonella",
+		"commonName": "Codling Moth",
+		"scientificName": "Cydia pomonella"
+	},
+	{
+		"id": "danaus_gilippus",
+		"commonName": "Queen Butterfly",
+		"scientificName": "Danaus gilippus"
+	},
+	{
+		"id": "danaus_plexippus",
+		"commonName": "Monarch Butterfly",
+		"scientificName": "Danaus plexippus"
+	},
+	{
+		"id": "dasymutilla_occidentalis",
+		"commonName": "Eastern Velvet Ant",
+		"scientificName": "Dasymutilla occidentalis"
+	},
+	{
+		"id": "dasymutilla_sackenii",
+		"commonName": "Sacken's Velvet Ant",
+		"scientificName": "Dasymutilla sackenii"
+	},
+	{
+		"id": "dendroctonus_brevicomis",
+		"commonName": "Western Pine Beetle",
+		"scientificName": "Dendroctonus brevicomis"
+	},
+	{
+		"id": "dendroctonus_ponderosae_rufipennis",
+		"commonName": "Mountain Pine Beetle / Spruce Bark Beetle",
+		"scientificName": "Dendroctonus ponderosae rufipennis"
+	},
+	{
+		"id": "dendroctonus_ponderosae_rufipennis_damage",
+		"commonName": "Mountain Pine Beetle / Spruce Beetle damage",
+		"scientificName": "Dendroctonus ponderosae rufipennis, damage"
+	},
+	{
+		"id": "dermestes_lardarius",
+		"commonName": "Larder Beetle",
+		"scientificName": "Dermestes lardarius"
+	},
+	{
+		"id": "dermestes_maculatus",
+		"commonName": "Hide Beetle",
+		"scientificName": "Dermestes maculatus"
+	},
+	{
+		"id": "dichelonyx_backii",
+		"commonName": "Green Rose Chafer",
+		"scientificName": "Dichelonyx backii"
+	},
+	{
+		"id": "dolichovespula_arenaria",
+		"commonName": "Aerial Yellowjacket",
+		"scientificName": "Dolichovespula arenaria"
+	},
+	{
+		"id": "dolichovespula_maculata",
+		"commonName": "Bald-faced Hornet",
+		"scientificName": "Dolichovespula maculata"
+	},
+	{
+		"id": "draeculacephala_crassicornis",
+		"commonName": "Sharpshooter Leafhopper",
+		"scientificName": "Draeculacephala crassicornis"
+	},
+	{
+		"id": "drosophila_melanogaster_suzukii",
+		"commonName": "Common Fruit Fly / Spotted-winged Drosophila",
+		"scientificName": "Drosophila melanogaster suzukii",
+		"invasive": true
+	},
+	{
+		"id": "dryocoetes_autographus",
+		"commonName": "Bark Beetle",
+		"scientificName": "Dryocoetes autographus"
+	},
+	{
+		"id": "elaphrus_purpurans",
+		"commonName": "Marsh Ground Beetle",
+		"scientificName": "Elaphrus purpurans"
+	},
+	{
+		"id": "ennomos_magnaria",
+		"commonName": "Maple Spanworm Moth",
+		"scientificName": "Ennomos magnaria"
+	},
+	{
+		"id": "epargyreus_clarus",
+		"commonName": "Silver-spotted Skipper",
+		"scientificName": "Epargyreus clarus"
+	},
+	{
+		"id": "ephestia_kuehniella",
+		"commonName": "Mediterranean Flour Moth",
+		"scientificName": "Ephestia kuehniella"
+	},
+	{
+		"id": "erynnis_propertius",
+		"commonName": "Propertius Duskywing",
+		"scientificName": "Erynnis propertius"
+	},
+	{
+		"id": "estigmene_acrea",
+		"commonName": "Salt Marsh Moth",
+		"scientificName": "Estigmene acrea"
+	},
+	{
+		"id": "euchloe_ausonides",
+		"commonName": "Large Marble",
+		"scientificName": "Euchloe ausonides"
+	},
+	{
+		"id": "euphydryas_chalcedona",
+		"commonName": "Variable Checkerspot",
+		"scientificName": "Euphydryas chalcedona"
+	},
+	{
+		"id": "everes_comyntas",
+		"commonName": "Eastern Tailed-Blue",
+		"scientificName": "Everes comyntas"
+	},
+	{
+		"id": "exochomus_quadripustulatus",
+		"commonName": "Pine Lady Beetle",
+		"scientificName": "Exochomus quadripustulatus"
+	},
+	{
+		"id": "exomala_orientalis",
+		"commonName": "Oriental Beetle",
+		"scientificName": "Exomala orientalis",
+		"invasive": true
+	},
+	{
+		"id": "galleria_mellonella",
+		"commonName": "Greater Wax Moth",
+		"scientificName": "Galleria mellonella"
+	},
+	{
+		"id": "gastrophysa_cyanea",
+		"commonName": "Green Dock Beetle",
+		"scientificName": "Gastrophysa cyanea"
+	},
+	{
+		"id": "graphocephala_atropunctata",
+		"commonName": "Blue-green Sharpshooter (a leafhopper)",
+		"scientificName": "Graphocephala atropunctata"
+	},
+	{
+		"id": "halictus_ligatus",
+		"commonName": "Ligated Furrow Bee",
+		"scientificName": "Halictus ligatus"
+	},
+	{
+		"id": "halyomorpha_halys",
+		"commonName": "Brown Marmorated Stink Bug",
+		"scientificName": "Halyomorpha halys",
+		"invasive": true
+	},
+	{
+		"id": "harmonia_axyridis",
+		"commonName": "Asian Lady Beetle",
+		"scientificName": "Harmonia axyridis"
+	},
+	{
+		"id": "harpalus_affinis",
+		"commonName": "Ground Beetle",
+		"scientificName": "Harpalus affinis"
+	},
+	{
+		"id": "harpalus_pensylvanicus",
+		"commonName": "Pennsylvania Ground Beetle",
+		"scientificName": "Harpalus pensylvanicus"
+	},
+	{
+		"id": "helicoverpa_zea",
+		"commonName": "Corn Earworm Moth",
+		"scientificName": "Helicoverpa zea"
+	},
+	{
+		"id": "hemaris_thetis",
+		"commonName": "Rocky Mountain Clearwing",
+		"scientificName": "Hemaris thetis"
+	},
+	{
+		"id": "hippodamia_convergens",
+		"commonName": "Convergent Lady Beetle",
+		"scientificName": "Hippodamia convergens"
+	},
+	{
+		"id": "hippodamia_tredecimpunctata",
+		"commonName": "Thirteen-spotted Lady Beetle",
+		"scientificName": "Hippodamia tredecimpunctata"
+	},
+	{
+		"id": "hofmannophila_pseudospretella",
+		"commonName": "Brown House Moth",
+		"scientificName": "Hofmannophila pseudospretella"
+	},
+	{
+		"id": "hyalophora_euryalus",
+		"commonName": "Ceanothus Silkmoth",
+		"scientificName": "Hyalophora euryalus"
+	},
+	{
+		"id": "hylephila_phyleus",
+		"commonName": "Fiery Skipper",
+		"scientificName": "Hylephila phyleus"
+	},
+	{
+		"id": "hyles_lineata",
+		"commonName": "White-lined Sphinx",
+		"scientificName": "Hyles lineata"
+	},
+	{
+		"id": "hylobius_warreni",
+		"commonName": "Warren Root Collar Weevil",
+		"scientificName": "Hylobius warreni"
+	},
+	{
+		"id": "hyphantria_cunea",
+		"commonName": "Fall Webworm Moth",
+		"scientificName": "Hyphantria cunea"
+	},
+	{
+		"id": "icaricia_icarioides",
+		"commonName": "Boisduval's Blue",
+		"scientificName": "Icaricia icarioides"
+	},
+	{
+		"id": "incisitermes_minor",
+		"commonName": "Western Drywood Termite",
+		"scientificName": "Incisitermes minor"
+	},
+	{
+		"id": "ips_pini",
+		"commonName": "Pine Engraver",
+		"scientificName": "Ips pini"
+	},
+	{
+		"id": "ips_typographus",
+		"commonName": "European Spruce Bark Beetle",
+		"scientificName": "Ips typographus",
+		"invasive": true
+	},
+	{
+		"id": "ips_typographus_damage",
+		"commonName": "European Spruce Bark Beetle damage",
+		"scientificName": "Ips typographus, damage",
+		"invasive": true
+	},
+	{
+		"id": "lacanobia_subjuncta",
+		"commonName": "Speckled Cutworm Moth",
+		"scientificName": "Lacanobia subjuncta"
+	},
+	{
+		"id": "lambdina_fiscellaria",
+		"commonName": "Hemlock Looper",
+		"scientificName": "Lambdina fiscellaria"
+	},
+	{
+		"id": "lasioderma_serricorne",
+		"commonName": "Cigarette Beetle",
+		"scientificName": "Lasioderma serricorne"
+	},
+	{
+		"id": "lasioglossum_zephyrus",
+		"commonName": "Zephyr Sweat Bee",
+		"scientificName": "Lasioglossum zephyrus"
+	},
+	{
+		"id": "lebia_viridis",
+		"commonName": "Green Lebia",
+		"scientificName": "Lebia viridis"
+	},
+	{
+		"id": "leptoglossus_occidentalis",
+		"commonName": "Western Conifer Seed Bug",
+		"scientificName": "Leptoglossus occidentalis"
+	},
+	{
+		"id": "limenitis_archippus",
+		"commonName": "Viceroy",
+		"scientificName": "Limenitis archippus"
+	},
+	{
+		"id": "limenitis_lorquini",
+		"commonName": "Lorquin's Admiral",
+		"scientificName": "Limenitis lorquini"
+	},
+	{
+		"id": "lucilia_sericata",
+		"commonName": "Common Green Bottle Fly",
+		"scientificName": "Lucilia sericata"
+	},
+	{
+		"id": "lycorma_delicatula",
+		"commonName": "Spotted Lanternfly",
+		"scientificName": "Lycorma delicatula",
+		"invasive": true
+	},
+	{
+		"id": "lymantria_dispar",
+		"commonName": "Spongy Moth",
+		"scientificName": "Lymantria dispar",
+		"invasive": true
+	},
+	{
+		"id": "lymantria_dispar_egg_mass",
+		"commonName": "Spongy Moth egg mass",
+		"scientificName": "Lymantria dispar, egg mass",
+		"invasive": true
+	},
+	{
+		"id": "lymantria_monacha",
+		"commonName": "Nun Moth",
+		"scientificName": "Lymantria monacha",
+		"invasive": true
+	},
+	{
+		"id": "lytta_cyanipennis",
+		"commonName": "Blister Beetle",
+		"scientificName": "Lytta cyanipennis"
+	},
+	{
+		"id": "malacosoma_californica_disstria",
+		"commonName": "Western Tent Caterpillar Moth / Forest Tent Caterpillar Moth",
+		"scientificName": "Malacosoma californica disstria"
+	},
+	{
+		"id": "mamestra_configurata",
+		"commonName": "Bertha Armyworm Moth",
+		"scientificName": "Mamestra configurata"
+	},
+	{
+		"id": "manduca_quinquemaculatus_sexta",
+		"commonName": "Five-spotted Hawk Moth / Carolina Sphinx",
+		"scientificName": "Manduca quinquemaculatus sexta"
+	},
+	{
+		"id": "mantis_religiosa",
+		"commonName": "European Mantis",
+		"scientificName": "Mantis religiosa"
+	},
+	{
+		"id": "megachile_rotundata",
+		"commonName": "Alfalfa Leafcutter Bee",
+		"scientificName": "Megachile rotundata"
+	},
+	{
+		"id": "mischocyttarus_flavitarsis",
+		"commonName": "Western Paper Wasp",
+		"scientificName": "Mischocyttarus flavitarsis"
+	},
+	{
+		"id": "monochamus_obtusus",
+		"commonName": "Obtuse Sawyer (a pine sawyer beetle)",
+		"scientificName": "Monochamus obtusus"
+	},
+	{
+		"id": "monochamus_scutellatus",
+		"commonName": "White-spotted Sawyer",
+		"scientificName": "Monochamus scutellatus"
+	},
+	{
+		"id": "musca_domestica",
+		"commonName": "House Fly",
+		"scientificName": "Musca domestica"
+	},
+	{
+		"id": "nebria_brevicollis",
+		"commonName": "European Gazelle Beetle",
+		"scientificName": "Nebria brevicollis"
+	},
+	{
+		"id": "neophasia_menapia",
+		"commonName": "Pine White",
+		"scientificName": "Neophasia menapia"
+	},
+	{
+		"id": "nepytia_phantasmaria",
+		"commonName": "Phantom Hemlock Looper",
+		"scientificName": "Nepytia phantasmaria"
+	},
+	{
+		"id": "nitidolimonius_resplendens",
+		"commonName": "Click Beetle",
+		"scientificName": "Nitidolimonius resplendens"
+	},
+	{
+		"id": "noctua_pronuba",
+		"commonName": "Large Yellow Underwing",
+		"scientificName": "Noctua pronuba"
+	},
+	{
+		"id": "nomia_melanderi",
+		"commonName": "Alkali Bee",
+		"scientificName": "Nomia melanderi"
+	},
+	{
+		"id": "nymphalis_antiopa",
+		"commonName": "Mourning Cloak",
+		"scientificName": "Nymphalis antiopa"
+	},
+	{
+		"id": "nymphalis_californica",
+		"commonName": "California Tortoiseshell",
+		"scientificName": "Nymphalis californica"
+	},
+	{
+		"id": "ochlodes_sylvanoides",
+		"commonName": "Woodland Skipper",
+		"scientificName": "Ochlodes sylvanoides"
+	},
+	{
+		"id": "oeneis_nevadensis",
+		"commonName": "Great Arctic",
+		"scientificName": "Oeneis nevadensis"
+	},
+	{
+		"id": "omus_californicus",
+		"commonName": "California Night-stalking Tiger Beetle",
+		"scientificName": "Omus californicus"
+	},
+	{
+		"id": "omus_dejeanii",
+		"commonName": "Dejean's Night-stalking Tiger Beetle",
+		"scientificName": "Omus dejeanii"
+	},
+	{
+		"id": "onthophagus_taurus",
+		"commonName": "Bull-headed Dung Beetle",
+		"scientificName": "Onthophagus taurus"
+	},
+	{
+		"id": "operophtera_brumata",
+		"commonName": "Winter Moth",
+		"scientificName": "Operophtera brumata",
+		"invasive": true
+	},
+	{
+		"id": "orgyia_pseudotsugata_vetusta",
+		"commonName": "Douglas-fir tussock moth / Western Tussock Moth",
+		"scientificName": "Orgyia pseudotsugata vetusta"
+	},
+	{
+		"id": "orthotomicus_caelatus",
+		"commonName": "Bark Beetle",
+		"scientificName": "Orthotomicus caelatus"
+	},
+	{
+		"id": "oryzaephilus_surinamensis",
+		"commonName": "Sawtoothed Grain Beetle",
+		"scientificName": "Oryzaephilus surinamensis"
+	},
+	{
+		"id": "osmia_cornifrons",
+		"commonName": "Hornfaced Bee",
+		"scientificName": "Osmia cornifrons"
+	},
+	{
+		"id": "osmia_lignaria",
+		"commonName": "Blue Orchard Mason Bee",
+		"scientificName": "Osmia lignaria"
+	},
+	{
+		"id": "other_insect",
+		"commonName": "Other insect",
+		"scientificName": "Other insect"
+	},
+	{
+		"id": "otiorhynchus_ovatus",
+		"commonName": "Strawberry Root Weevil",
+		"scientificName": "Otiorhynchus ovatus"
+	},
+	{
+		"id": "otiorhynchus_sulcatus",
+		"commonName": "Black Vine Weevil",
+		"scientificName": "Otiorhynchus sulcatus"
+	},
+	{
+		"id": "pachysphinx_occidentalis",
+		"commonName": "Big Poplar Sphinx",
+		"scientificName": "Pachysphinx occidentalis"
+	},
+	{
+		"id": "paonias_myops",
+		"commonName": "Small-eyed Sphinx",
+		"scientificName": "Paonias myops"
+	},
+	{
+		"id": "papilio_eurymedon",
+		"commonName": "Pale Swallowtail",
+		"scientificName": "Papilio eurymedon"
+	},
+	{
+		"id": "papilio_polyxenes_zelicaon",
+		"commonName": "Black Swallowtail / Anise Swallowtail",
+		"scientificName": "Papilio polyxenes zelicaon"
+	},
+	{
+		"id": "papilio_rutulus",
+		"commonName": "Western Tiger Swallowtail",
+		"scientificName": "Papilio rutulus"
+	},
+	{
+		"id": "pennisetia_marginatum",
+		"commonName": "Raspberry Crown Borer",
+		"scientificName": "Pennisetia marginatum"
+	},
+	{
+		"id": "pepsis_thisbe",
+		"commonName": "Tarantula Hawk",
+		"scientificName": "Pepsis thisbe"
+	},
+	{
+		"id": "peridroma_saucia",
+		"commonName": "Variegated Cutworm Moth",
+		"scientificName": "Peridroma saucia"
+	},
+	{
+		"id": "periplaneta_americana",
+		"commonName": "American Cockroach",
+		"scientificName": "Periplaneta americana"
+	},
+	{
+		"id": "phaenops_gentilis",
+		"commonName": "Metallic Wood-boring Beetle",
+		"scientificName": "Phaenops gentilis"
+	},
+	{
+		"id": "philanthus_gibbosus",
+		"commonName": "Hump-backed Beewolf",
+		"scientificName": "Philanthus gibbosus"
+	},
+	{
+		"id": "photinus_californicus",
+		"commonName": "Firefly",
+		"scientificName": "Photinus californicus"
+	},
+	{
+		"id": "phryganidia_californica",
+		"commonName": "California Oakworm Moth",
+		"scientificName": "Phryganidia californica"
+	},
+	{
+		"id": "phyciodes_cocyta",
+		"commonName": "Northern Crescent",
+		"scientificName": "Phyciodes cocyta"
+	},
+	{
+		"id": "phyciodes_mylitta",
+		"commonName": "Mylitta Crescent",
+		"scientificName": "Phyciodes mylitta"
+	},
+	{
+		"id": "pieris_rapae",
+		"commonName": "Cabbage White",
+		"scientificName": "Pieris rapae"
+	},
+	{
+		"id": "pissodes_strobi",
+		"commonName": "White Pine Weevil",
+		"scientificName": "Pissodes strobi"
+	},
+	{
+		"id": "pissodes_strobi_damage",
+		"commonName": "White Pine Weevil damage",
+		"scientificName": "Pissodes strobi, damage"
+	},
+	{
+		"id": "platycerus_oregonensis",
+		"commonName": "Oregon Stag Beetle",
+		"scientificName": "Platycerus oregonensis"
+	},
+	{
+		"id": "platypedia_areolata",
+		"commonName": "Cicada",
+		"scientificName": "Platypedia areolata"
+	},
+	{
+		"id": "plebejus_melissa",
+		"commonName": "Melissa Blue",
+		"scientificName": "Plebejus melissa"
+	},
+	{
+		"id": "plodia_interpunctella",
+		"commonName": "Indianmeal Moth",
+		"scientificName": "Plodia interpunctella"
+	},
+	{
+		"id": "plutella_xylostella",
+		"commonName": "Diamondback Moth",
+		"scientificName": "Plutella xylostella"
+	},
+	{
+		"id": "polistes_aurifer",
+		"commonName": "Golden Paper Wasp",
+		"scientificName": "Polistes aurifer"
+	},
+	{
+		"id": "polistes_dominula",
+		"commonName": "European Paper Wasp",
+		"scientificName": "Polistes dominula",
+		"invasive": true
+	},
+	{
+		"id": "polistes_metricus",
+		"commonName": "Metric Paper Wasp",
+		"scientificName": "Polistes metricus"
+	},
+	{
+		"id": "polites_peckius",
+		"commonName": "Peck's Skipper",
+		"scientificName": "Polites peckius"
+	},
+	{
+		"id": "polydrusus_impressifrons",
+		"commonName": "Pale Green Weevil",
+		"scientificName": "Polydrusus impressifrons"
+	},
+	{
+		"id": "polygonia_satyrus",
+		"commonName": "Satyr Comma",
+		"scientificName": "Polygonia satyrus"
+	},
+	{
+		"id": "polygraphus_rufipennis",
+		"commonName": "Four-eyed Spruce Bark Beetle",
+		"scientificName": "Polygraphus rufipennis"
+	},
+	{
+		"id": "polyphylla_crinita_decemlineata",
+		"commonName": "Long-haired / Ten-lined June Beetle",
+		"scientificName": "Polyphylla crinita decemlineata"
+	},
+	{
+		"id": "pontia_protodice",
+		"commonName": "Checkered White",
+		"scientificName": "Pontia protodice"
+	},
+	{
+		"id": "popillia_japonica",
+		"commonName": "Japanese Beetle",
+		"scientificName": "Popillia japonica",
+		"invasive": true
+	},
+	{
+		"id": "prionoxystus_robiniae",
+		"commonName": "Carpenterworm Moth",
+		"scientificName": "Prionoxystus robiniae"
+	},
+	{
+		"id": "prionus_californicus",
+		"commonName": "California Prionus (California Root Borer)",
+		"scientificName": "Prionus californicus"
+	},
+	{
+		"id": "promecognathus_laevissimus",
+		"commonName": "Ground Beetle",
+		"scientificName": "Promecognathus laevissimus"
+	},
+	{
+		"id": "propylea_quatuordecimpunctata",
+		"commonName": "Fourteen-spotted Lady Beetle",
+		"scientificName": "Propylea quatuordecimpunctata"
+	},
+	{
+		"id": "pseudaletia_unipuncta",
+		"commonName": "True Armyworm Moth",
+		"scientificName": "Pseudaletia unipuncta"
+	},
+	{
+		"id": "pseudogaurotina_cressoni",
+		"commonName": "Longhorn Beetle",
+		"scientificName": "Pseudogaurotina cressoni"
+	},
+	{
+		"id": "psyllobora_vigintimaculata",
+		"commonName": "Twenty-spotted Lady Beetle",
+		"scientificName": "Psyllobora vigintimaculata"
+	},
+	{
+		"id": "pterostichus_lama",
+		"commonName": "Ground Beetle",
+		"scientificName": "Pterostichus lama"
+	},
+	{
+		"id": "pterostichus_melanarius",
+		"commonName": "Common Black Ground Beetle",
+		"scientificName": "Pterostichus melanarius"
+	},
+	{
+		"id": "pyrrharctia_isabella",
+		"commonName": "Isabella Tiger Moth",
+		"scientificName": "Pyrrharctia isabella"
+	},
+	{
+		"id": "reticulitermes_hesperus",
+		"commonName": "Western Subterranean Termite",
+		"scientificName": "Reticulitermes hesperus"
+	},
+	{
+		"id": "rhyzopertha_dominica",
+		"commonName": "Lesser Grain Borer",
+		"scientificName": "Rhyzopertha dominica"
+	},
+	{
+		"id": "rosalia_funebris",
+		"commonName": "Banded Alder Borer",
+		"scientificName": "Rosalia funebris"
+	},
+	{
+		"id": "sabulodes_aegrotata",
+		"commonName": "Omnivorous Looper",
+		"scientificName": "Sabulodes aegrotata"
+	},
+	{
+		"id": "satyrium_saepium",
+		"commonName": "Hedgerow Hairstreak",
+		"scientificName": "Satyrium saepium"
+	},
+	{
+		"id": "scaphinotus_interruptus",
+		"commonName": "Snail-eating Ground Beetle",
+		"scientificName": "Scaphinotus interruptus"
+	},
+	{
+		"id": "scarites_subterraneus",
+		"commonName": "Big-headed Ground Beetle",
+		"scientificName": "Scarites subterraneus"
+	},
+	{
+		"id": "sceliphron_caementarium",
+		"commonName": "Black-and-yellow Mud Dauber",
+		"scientificName": "Sceliphron caementarium"
+	},
+	{
+		"id": "scolytus_multistriatus",
+		"commonName": "Smaller European Elm Bark Beetle",
+		"scientificName": "Scolytus multistriatus",
+		"invasive": true
+	},
+	{
+		"id": "scolytus_multistriatus_damage",
+		"commonName": "Smaller European Elm Bark Beetle damage",
+		"scientificName": "Scolytus multistriatus, damage",
+		"invasive": true
+	},
+	{
+		"id": "scolytus_ventralis_damage",
+		"commonName": "Fir Engraver damage",
+		"scientificName": "Scolytus ventralis, damage"
+	},
+	{
+		"id": "sinodendron_rugosum",
+		"commonName": "Rugose Stag Beetle",
+		"scientificName": "Sinodendron rugosum"
+	},
+	{
+		"id": "sitophilus_granarius_oryzae",
+		"commonName": "Wheat Weevil / Rice Weevil",
+		"scientificName": "Sitophilus granarius oryzae"
+	},
+	{
+		"id": "sphecius",
+		"commonName": "Cicada-killer Wasp",
+		"scientificName": "Sphecius species"
+	},
+	{
+		"id": "sphinx_chersis",
+		"commonName": "Great Ash Sphinx",
+		"scientificName": "Sphinx chersis"
+	},
+	{
+		"id": "sphinx_perelegans",
+		"commonName": "Elegant Sphinx",
+		"scientificName": "Sphinx perelegans"
+	},
+	{
+		"id": "spilosoma_virginica",
+		"commonName": "Virginian Tiger Moth",
+		"scientificName": "Spilosoma virginica"
+	},
+	{
+		"id": "spodoptera_exigua",
+		"commonName": "Beet Armyworm Moth",
+		"scientificName": "Spodoptera exigua"
+	},
+	{
+		"id": "spodoptera_frugiperda",
+		"commonName": "Fall Armyworm Moth",
+		"scientificName": "Spodoptera frugiperda"
+	},
+	{
+		"id": "spodoptera_ornithogalli",
+		"commonName": "Yellow-striped Armyworm Moth",
+		"scientificName": "Spodoptera ornithogalli"
+	},
+	{
+		"id": "stagmomantis_limbata",
+		"commonName": "Bordered Mantis",
+		"scientificName": "Stagmomantis limbata"
+	},
+	{
+		"id": "stegobium_paniceum",
+		"commonName": "Drugstore Beetle",
+		"scientificName": "Stegobium paniceum"
+	},
+	{
+		"id": "stomoxys_calcitrans",
+		"commonName": "Stable Fly",
+		"scientificName": "Stomoxys calcitrans"
+	},
+	{
+		"id": "strymon_melinus",
+		"commonName": "Gray Hairstreak",
+		"scientificName": "Strymon melinus"
+	},
+	{
+		"id": "supella_longipalpa",
+		"commonName": "Brown-banded Cockroach",
+		"scientificName": "Supella longipalpa"
+	},
+	{
+		"id": "synanthedon_exitiosa",
+		"commonName": "Peachtree Borer",
+		"scientificName": "Synanthedon exitiosa"
+	},
+	{
+		"id": "tabanus_punctifer",
+		"commonName": "Western Horse Fly",
+		"scientificName": "Tabanus punctifer"
+	},
+	{
+		"id": "temnoscheila_chlorodia",
+		"commonName": "Bark-gnawing Beetle",
+		"scientificName": "Temnoscheila chlorodia"
+	},
+	{
+		"id": "tenebrio_molitor_obscurus",
+		"commonName": "Yellow Mealworm Beetle / Dark Mealworm",
+		"scientificName": "Tenebrio molitor obscurus"
+	},
+	{
+		"id": "tenodera_sinensis",
+		"commonName": "Chinese Mantis",
+		"scientificName": "Tenodera sinensis"
+	},
+	{
+		"id": "tent_web_damage",
+		"commonName": "Fall Webworm / Tent Caterpillar web",
+		"scientificName": "Hyphantria cunea, Malacosoma"
+	},
+	{
+		"id": "termite_damage",
+		"commonName": "Termite damage",
+		"scientificName": "Coptotermes, Zootermopsis, Incisitermes"
+	},
+	{
+		"id": "tharsalea_helloides",
+		"commonName": "Purplish Copper",
+		"scientificName": "Tharsalea helloides"
+	},
+	{
+		"id": "tharsalea_heteronea",
+		"commonName": "Blue Copper",
+		"scientificName": "Tharsalea heteronea"
+	},
+	{
+		"id": "tinea_pellionella",
+		"commonName": "Case-bearing Clothes Moth",
+		"scientificName": "Tinea pellionella"
+	},
+	{
+		"id": "tineola_bisselliella",
+		"commonName": "Webbing Clothes Moth",
+		"scientificName": "Tineola bisselliella"
+	},
+	{
+		"id": "trachykele_blondeli",
+		"commonName": "Western Cedar Borer",
+		"scientificName": "Trachykele blondeli"
+	},
+	{
+		"id": "tribolium_castaneum",
+		"commonName": "Red Flour Beetle",
+		"scientificName": "Tribolium castaneum"
+	},
+	{
+		"id": "trichocnemis_spiculatus",
+		"commonName": "Ponderous Borer",
+		"scientificName": "Trichocnemis spiculatus"
+	},
+	{
+		"id": "trichoplusia_ni",
+		"commonName": "Cabbage Looper Moth",
+		"scientificName": "Trichoplusia ni"
+	},
+	{
+		"id": "trogoderma_variabile",
+		"commonName": "Warehouse Beetle",
+		"scientificName": "Trogoderma variabile"
+	},
+	{
+		"id": "trypodendron_lineatum",
+		"commonName": "Striped Ambrosia Beetle",
+		"scientificName": "Trypodendron lineatum"
+	},
+	{
+		"id": "tyria_jacobaeae",
+		"commonName": "Cinnabar Moth",
+		"scientificName": "Tyria jacobaeae"
+	},
+	{
+		"id": "udea_profundalis",
+		"commonName": "False Celery Leaftier",
+		"scientificName": "Udea profundalis"
+	},
+	{
+		"id": "vanessa_annabella",
+		"commonName": "West Coast Lady",
+		"scientificName": "Vanessa annabella"
+	},
+	{
+		"id": "vanessa_atalanta",
+		"commonName": "Red Admiral",
+		"scientificName": "Vanessa atalanta"
+	},
+	{
+		"id": "vanessa_cardui",
+		"commonName": "Painted Lady",
+		"scientificName": "Vanessa cardui"
+	},
+	{
+		"id": "vanessa_virginiensis",
+		"commonName": "American Lady",
+		"scientificName": "Vanessa virginiensis"
+	},
+	{
+		"id": "vespa_mandarinia",
+		"commonName": "Asian Giant Hornet",
+		"scientificName": "Vespa mandarinia",
+		"invasive": true
+	},
+	{
+		"id": "vespula_germanica_pensylvanica",
+		"commonName": "German Yellowjacket / Western Yellowjacket",
+		"scientificName": "Vespula germanica pensylvanica"
+	},
+	{
+		"id": "xenoglossa_pruinosa",
+		"commonName": "Hoary Squash Bee",
+		"scientificName": "Xenoglossa pruinosa"
+	},
+	{
+		"id": "xyleborus_monographus",
+		"commonName": "Mediterranean Oak Borer",
+		"scientificName": "Xyleborus monographus",
+		"invasive": true
+	},
+	{
+		"id": "xylocopa_sonorina",
+		"commonName": "Valley Carpenter Bee",
+		"scientificName": "Xylocopa sonorina"
+	},
+	{
+		"id": "xylocopa_virginica",
+		"commonName": "Eastern Carpenter Bee",
+		"scientificName": "Xylocopa virginica"
+	},
+	{
+		"id": "zale_lunata",
+		"commonName": "Lunate Zale",
+		"scientificName": "Zale lunata"
+	},
+	{
+		"id": "zootermopsis_angusticollis",
+		"commonName": "Pacific Dampwood Termite",
+		"scientificName": "Zootermopsis angusticollis"
+	}
+]
