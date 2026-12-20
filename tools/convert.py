@@ -18,7 +18,12 @@ from onnx2torch import convert
 
 def main() -> None:
     onnx_path, out_path = sys.argv[1:3]
-    model = convert(onnx.load(onnx_path)).eval()
+    graph = onnx.load(onnx_path)
+    # onnx2torch can't handle optional inputs left empty (Clip with only a min, in the sim head).
+    for node in graph.graph.node:
+        while node.input and node.input[-1] == "":
+            node.input.pop()
+    model = convert(graph).eval()
     example = torch.zeros(1, 3, 224, 224)
     traced = torch.jit.trace(model, example)
 
