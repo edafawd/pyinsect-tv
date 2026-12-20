@@ -1,5 +1,5 @@
 build/
-Resources/
+/Resources/
 PyinsectTV.xcodeproj/
 App/Info.plist
 .DS_Store
