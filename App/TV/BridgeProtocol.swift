@@ -65,7 +65,7 @@ final class BridgeProtocol: URLProtocol {
     override class func canonicalRequest(for request: URLRequest) -> URLRequest { request }
 
     private var clientThread: Thread?
-    private var task: URLSessionDataTask?
+    private var fetchTask: URLSessionDataTask?
     private var stopped = false
 
     override func startLoading() {
@@ -86,7 +86,7 @@ final class BridgeProtocol: URLProtocol {
 
     override func stopLoading() {
         stopped = true
-        task?.cancel()
+        fetchTask?.cancel()
     }
 
     // MARK: The page
@@ -97,7 +97,7 @@ final class BridgeProtocol: URLProtocol {
         }
         URLProtocol.setProperty(true, forKey: Self.handledKey, in: mutable)
         mutable.cachePolicy = .reloadIgnoringLocalCacheData
-        task = Self.session.dataTask(with: mutable as URLRequest) { [weak self] data, response, error in
+        fetchTask = Self.session.dataTask(with: mutable as URLRequest) { [weak self] data, response, error in
             guard let self else { return }
             guard let data, let http = response as? HTTPURLResponse, error == nil else {
                 return self.fail(error ?? URLError(.badServerResponse))
@@ -107,7 +107,7 @@ final class BridgeProtocol: URLProtocol {
             }
             self.finish(BridgeResponse(contentType: "text/html; charset=utf-8", body: Data(Self.inject(into: html).utf8)))
         }
-        task?.resume()
+        fetchTask?.resume()
     }
 
     /// Lays the page out 1280 CSS pixels wide (shown 1.5x on a 1920 TV: readable from the sofa),
